@@ -1,8 +1,30 @@
 # /research — Deep Industry Research Skill for Claude Code
 
-A Claude Code skill that researches any industry by pulling insights from YouTube videos, blog posts, news articles, and social media — then compiles everything into a structured report and optionally emails you a beautifully formatted digest.
+**Pick an industry. Choose your sources. Get a research report in your inbox.**
 
-https://github.com/user-attachments/assets/placeholder-demo-video
+One command. Claude does the rest — transcribes YouTube videos, scrapes articles, pulls social media posts, and emails you a beautiful report. Set it on a schedule and never miss a trend again.
+
+```
+/research
+```
+
+## How It Works
+
+```mermaid
+flowchart LR
+    A["You type<br/><b>/research</b>"] --> B["Pick an<br/>industry"]
+    B --> C["Choose<br/>sources"]
+    C --> D["Claude researches<br/>everything in parallel"]
+    D --> E["Get a beautiful<br/>report in your inbox"]
+    E --> F["Set a schedule:<br/>daily, weekly,<br/>or bi-weekly"]
+
+    style A fill:#0f172a,stroke:#334155,color:#fff
+    style B fill:#1e40af,stroke:#3b82f6,color:#fff
+    style C fill:#1e40af,stroke:#3b82f6,color:#fff
+    style D fill:#7e22ce,stroke:#a855f7,color:#fff
+    style E fill:#15803d,stroke:#22c55e,color:#fff
+    style F fill:#c2410c,stroke:#f97316,color:#fff
+```
 
 ## What It Does
 
@@ -10,12 +32,10 @@ https://github.com/user-attachments/assets/placeholder-demo-video
 2. **Claude suggests sub-topics** based on what's trending right now
 3. **You choose your sources** — YouTube, news, blogs, social media, or all of them
 4. **Claude researches everything in parallel** — transcribes YouTube videos, scrapes articles, pulls social media posts
-5. **You get a structured report** saved as markdown + optionally emailed to you as a beautiful HTML email
-6. **Set it on a schedule** — get a daily, weekly, or bi-weekly research digest delivered to your inbox
+5. **You get a structured report** emailed to you as a beautifully formatted HTML email
+6. **Set it on a schedule** — daily, weekly, or bi-weekly research digest delivered to your inbox
 
-### Example Output
-
-Here's what the email looks like:
+### What the Email Looks Like
 
 - Gradient header with research metadata
 - Executive summary with bold key findings
@@ -36,7 +56,7 @@ Copy the skill folder into your Claude Code skills directory:
 
 ```bash
 # Clone the repo
-git clone https://github.com/jasonedward/claude-research-skill.git
+git clone https://github.com/Jedward23/claude-research-skill.git
 
 # Copy the skill to your Claude Code skills directory
 cp -r claude-research-skill/skills/research ~/.claude/skills/research
@@ -46,7 +66,7 @@ Or if you prefer, just copy the single file manually:
 
 ```bash
 mkdir -p ~/.claude/skills/research
-curl -o ~/.claude/skills/research/SKILL.md https://raw.githubusercontent.com/jasonedward/claude-research-skill/main/skills/research/SKILL.md
+curl -o ~/.claude/skills/research/SKILL.md https://raw.githubusercontent.com/Jedward23/claude-research-skill/main/skills/research/SKILL.md
 ```
 
 ### Step 2: Get Your Supadata API Key (Required)
